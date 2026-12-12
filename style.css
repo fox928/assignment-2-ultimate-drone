@@ -1,3 +1,7 @@
+/* انا مستيني  العشره  من عشره  ياهندسه 
+وانا محمد سلام  الي كان معاك  في المحاضرره  الي فاتت بتاع meta tag 
+انا مستني العشره من عشره  المره  🥺🥺🥺 */
+
 :root {
   --purple: #8e51ff;
   --purple-dark: #7021db;
@@ -37,7 +41,7 @@ body > section {
   display: flow-root;
 }
 
-/* Navigation */
+
 .header {
   position: sticky;
   top: 0;
@@ -104,7 +108,6 @@ body > section {
   width: 100%;
 }
 
-/* Product overview */
 .hero-section, .specifications-inner, .container, .cards {
   width: 91.4%;
   max-width: 1280px;
